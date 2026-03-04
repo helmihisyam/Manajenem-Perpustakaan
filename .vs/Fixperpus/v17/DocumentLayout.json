@@ -1,0 +1,389 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\anggota.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:anggota.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|c:\\users\\mda_xii\\source\\repos\\coba1perpusmodif\\tambahpetugas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:tambahpetugas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\tambah_buku.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:tambah_buku.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\pinjaman.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:pinjaman.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\pengembalian.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:pengembalian.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\pengaturanakun.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:pengaturanakun.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\masuk.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:masuk.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\home petugas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:home petugas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\home.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:home.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\daftar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:daftar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\home.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:home.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\masuk.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:masuk.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\tambahpetugas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:tambahpetugas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\tambah_buku.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:tambah_buku.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\pinjaman.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:pinjaman.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\pengembalian.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:pengembalian.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\pengaturanakun.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:pengaturanakun.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\home petugas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:home petugas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\daftar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:daftar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\anggota.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:anggota.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\globalsession.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EB469EBB-14D7-4440-B062-AC93B1235ED8}|Fixperpus.vbproj|solutionrelative:globalsession.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Tambah_Buku.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Tambah_Buku.vb",
+              "RelativeDocumentMoniker": "Tambah_Buku.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Tambah_Buku.vb [Design]*",
+              "RelativeToolTip": "Tambah_Buku.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T14:53:03.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tambah_Buku.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Tambah_Buku.vb",
+              "RelativeDocumentMoniker": "Tambah_Buku.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Tambah_Buku.vb*",
+              "RelativeToolTip": "Tambah_Buku.vb*",
+              "ViewState": "AgIAABYCAAAAAAAAAAAYwEMCAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-09T06:01:42.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Tambahpetugas.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Tambahpetugas.vb",
+              "RelativeDocumentMoniker": "Tambahpetugas.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Tambahpetugas.vb [Design]",
+              "RelativeToolTip": "Tambahpetugas.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T14:53:10.2Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tambahpetugas.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Tambahpetugas.vb",
+              "RelativeDocumentMoniker": "Tambahpetugas.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Tambahpetugas.vb",
+              "RelativeToolTip": "Tambahpetugas.vb",
+              "ViewState": "AgIAANcAAAAAAAAAAAAUwOEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-09T06:07:26.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Masuk.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Masuk.vb",
+              "RelativeDocumentMoniker": "Masuk.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Masuk.vb [Design]*",
+              "RelativeToolTip": "Masuk.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T13:25:27.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Home.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Home.vb",
+              "RelativeDocumentMoniker": "Home.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Home.vb [Design]",
+              "RelativeToolTip": "Home.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T14:35:39.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Anggota.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Anggota.vb",
+              "RelativeDocumentMoniker": "Anggota.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Anggota.vb [Design]",
+              "RelativeToolTip": "Anggota.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T14:35:56.227Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pinjaman.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pinjaman.vb",
+              "RelativeDocumentMoniker": "Pinjaman.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pinjaman.vb*",
+              "RelativeToolTip": "Pinjaman.vb*",
+              "ViewState": "AgIAABcDAAAAAAAAAAAiwEUDAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-25T06:00:05.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Pinjaman.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pinjaman.vb",
+              "RelativeDocumentMoniker": "Pinjaman.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pinjaman.vb [Design]*",
+              "RelativeToolTip": "Pinjaman.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T14:51:49.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pengembalian.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pengembalian.vb",
+              "RelativeDocumentMoniker": "Pengembalian.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pengembalian.vb*",
+              "RelativeToolTip": "Pengembalian.vb*",
+              "ViewState": "AgIAAK8CAAAAAAAAAAAiwN0CAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-25T07:40:34.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Pengembalian.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pengembalian.vb",
+              "RelativeDocumentMoniker": "Pengembalian.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pengembalian.vb [Design]*",
+              "RelativeToolTip": "Pengembalian.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T14:50:03.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Pengaturanakun.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pengaturanakun.vb",
+              "RelativeDocumentMoniker": "Pengaturanakun.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pengaturanakun.vb*",
+              "RelativeToolTip": "Pengaturanakun.vb*",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAQwNAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-09T06:08:51.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Pengaturanakun.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pengaturanakun.vb",
+              "RelativeDocumentMoniker": "Pengaturanakun.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Pengaturanakun.vb [Design]*",
+              "RelativeToolTip": "Pengaturanakun.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T14:48:42.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Masuk.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Masuk.vb",
+              "RelativeDocumentMoniker": "Masuk.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Masuk.vb*",
+              "RelativeToolTip": "Masuk.vb*",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAGkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-17T14:47:12.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Home.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Home.vb",
+              "RelativeDocumentMoniker": "Home.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Home.vb*",
+              "RelativeToolTip": "Home.vb*",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwFwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-09T05:51:01.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Home Petugas.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Home Petugas.vb",
+              "RelativeDocumentMoniker": "Home Petugas.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Home Petugas.vb*",
+              "RelativeToolTip": "Home Petugas.vb*",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-20T14:12:51.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Home Petugas.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Home Petugas.vb",
+              "RelativeDocumentMoniker": "Home Petugas.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Home Petugas.vb [Design]*",
+              "RelativeToolTip": "Home Petugas.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T14:48:28.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dasboard.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Dasboard.vb",
+              "RelativeDocumentMoniker": "Dasboard.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Dasboard.vb*",
+              "RelativeToolTip": "Dasboard.vb*",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAwGEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-09T05:52:45.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Dasboard.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Dasboard.vb",
+              "RelativeDocumentMoniker": "Dasboard.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Dasboard.vb [Design]*",
+              "RelativeToolTip": "Dasboard.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T14:43:01.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "daftar.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\daftar.vb",
+              "RelativeDocumentMoniker": "daftar.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\daftar.vb*",
+              "RelativeToolTip": "daftar.vb*",
+              "ViewState": "AgIAAFEAAAAAAAAAAAA7wHkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-09T02:27:02.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "daftar.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\daftar.vb",
+              "RelativeDocumentMoniker": "daftar.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\daftar.vb [Design]*",
+              "RelativeToolTip": "daftar.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T04:53:24.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Anggota.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Anggota.vb",
+              "RelativeDocumentMoniker": "Anggota.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\Anggota.vb",
+              "RelativeToolTip": "Anggota.vb",
+              "ViewState": "AgIAABECAAAAAAAAAAAswDoCAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-09T05:58:16.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GlobalSession.vb",
+              "DocumentMoniker": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\GlobalSession.vb",
+              "RelativeDocumentMoniker": "GlobalSession.vb",
+              "ToolTip": "C:\\Users\\MDA_XII\\source\\repos\\coba1perpusmodif\\GlobalSession.vb",
+              "RelativeToolTip": "GlobalSession.vb",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-20T14:18:04.704Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
